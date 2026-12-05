@@ -78,7 +78,7 @@ android {
     ndkVersion rootProject.ext.ndkVersion
     buildToolsVersion rootProject.ext.buildToolsVersion
     compileSdk rootProject.ext.compileSdkVersion
-    
+
     def packageJson = new JsonSlurper().parse(
       file("$rootDir/../package.json")
     )
