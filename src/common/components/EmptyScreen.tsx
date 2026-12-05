@@ -1,4 +1,5 @@
-import {StyleSheet, Text, View} from 'react-native';
+import {StyleSheet, View} from 'react-native';
+import {Text} from '$common/components/ThemedText';
 import {Icon, useTheme} from 'react-native-paper';
 
 type EmptyScreenProps = {

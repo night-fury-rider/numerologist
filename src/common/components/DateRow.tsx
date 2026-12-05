@@ -1,6 +1,7 @@
 import React from 'react';
 import {View, StyleSheet} from 'react-native';
-import {Card, Text, IconButton, useTheme} from 'react-native-paper';
+import {Card, IconButton, useTheme} from 'react-native-paper';
+import {Text} from '$common/components/ThemedText';
 import Icon from 'react-native-vector-icons/MaterialCommunityIcons';
 
 import {BIRTHDAY} from '$common/constants/strings.constants';

@@ -1,4 +1,4 @@
-import {Text} from 'react-native';
+import {Text} from '$common/components/ThemedText';
 import {Component, ErrorInfo, ReactNode} from 'react';
 
 type TProps = {

@@ -1,6 +1,7 @@
 import React from 'react';
 import {ScrollView, StyleSheet, View} from 'react-native';
-import {Card, Text, useTheme} from 'react-native-paper';
+import {Card, useTheme} from 'react-native-paper';
+import {Text} from '$common/components/ThemedText';
 import Icon from 'react-native-vector-icons/MaterialCommunityIcons';
 
 import pkg from '$root/package.json';

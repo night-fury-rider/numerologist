@@ -4,10 +4,9 @@ import {
   Card,
   Divider,
   Provider as PaperProvider,
-  Text,
   useTheme,
 } from 'react-native-paper';
-
+import {Text} from '$common/components/ThemedText';
 import TextInput from '$common/components/AlphabetInput';
 import Badge from '$common/components/Badge';
 import {DASHBOARD} from '$common/constants/strings.constants';

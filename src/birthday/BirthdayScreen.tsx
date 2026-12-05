@@ -1,13 +1,14 @@
 import {useEffect, useRef, useState} from 'react';
 import {ScrollView, StyleSheet, View} from 'react-native';
 
-import {Card, Text, useTheme} from 'react-native-paper';
+import {Card, useTheme} from 'react-native-paper';
 import {SafeAreaProvider} from 'react-native-safe-area-context';
 
 import {BIRTHDAY} from '$common/constants/strings.constants';
 import {getDateString} from '$common/services/UtilService';
 import {getNumericSumValue} from '$dashboard/DashboardService';
 import DatePicker, {DatePickerHandle} from 'common/components/DatePicker';
+import {Text} from '$common/components/ThemedText';
 
 // TODO: Use specific type instead of any
 const BirthdayScreen = () => {

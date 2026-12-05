@@ -1,12 +1,12 @@
 import React, {forwardRef, useImperativeHandle, useState} from 'react';
 import {
   View,
-  Text,
   TouchableOpacity,
   StyleSheet,
   Platform,
   TextInput,
 } from 'react-native';
+import {Text} from '$common/components/ThemedText';
 import DateTimePicker from '@react-native-community/datetimepicker';
 
 import {COMMON} from '$common/constants/strings.constants';
